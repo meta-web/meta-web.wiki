@@ -1,4 +1,4 @@
-# Draft of Node.JS META API library usage and structure
+# Draft of Node.JS META API library
 
 **Modules**
 
