@@ -84,7 +84,7 @@ myApi.resource("http://myservice.tld/api/contacts").resolve({
 	resource.setValue(path, value);
 	resource.getAttribute(path);
 	resource.getProperty(path);
-	resource.updateModel(); //Recalculates model expressions manuyll - not necesary if updateModel config property is true
+	resource.updateModel(); //Recalculates model expressions manually - not necesary if updateModel config property is true
 
 	//We also have shorthands
 	resource.value(path); //Same as getValue(path)
@@ -113,9 +113,9 @@ myApi.resource("http://myservice.tld/api/contacts").resolve({
 	});
 
 	//Navigation
-	resource.parent(); 			//Return wrapper to parent resource
+	resource.parent(); 		//Return wrapper to parent resource
 	resource.previous(); 		//Return wrapper to previous resource if provided in schema
-	resource.next(); 			//Return wrapper to next resource if provided in schema
+	resource.next(); 		//Return wrapper to next resource if provided in schema
 	resource.rel('invoices');	//Return wrapper to 'invoices' related resource
 
 	//Relative resource wrapper
@@ -170,3 +170,7 @@ myApi.resolve("my/device/topic");
 
 //Will subscribe to topic 'my/device/topic/$__schema' and will wait for first message
 ```
+
+## Caching
+
+Library should be able to cache schemas for better performance. So we need to be able to configure caching policy.
