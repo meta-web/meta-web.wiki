@@ -1,5 +1,3 @@
-# Roadmap
-
 ## Milestone #1 - Presentation
 
 - New website with better content and concept explanation
