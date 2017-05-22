@@ -89,6 +89,7 @@ myApi.resource("http://myservice.tld/api/contacts").resolve({
 	//We also have shorthands
 	resource.value(path); //Same as getValue(path)
 	resource.attr(path); //Same as getAttribute(path);
+	resource.prop(path); //Same as getProperty(path);
 
 	//Get resource data
 	resource.get().then(function(res){
